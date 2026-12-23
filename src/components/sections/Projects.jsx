@@ -104,8 +104,7 @@ const Projects = ({ openModal, setOpenModal }) => {
             marginBottom: "40px",
           }}
         >
-          I have worked on a wide range of projects. From web apps to android
-          apps. Here are some of my projects.
+          Data projects using Python, SQL, Excel and dashboards to turn raw data into clear insights.
         </Desc>
         <ToggleButtonGroup>
           <ToggleButton
@@ -116,24 +115,24 @@ const Projects = ({ openModal, setOpenModal }) => {
           </ToggleButton>
           <Divider />
           <ToggleButton
-            active={toggle === "ci/cd"}
-            onClick={() => setToggle("ci/cd")}
+            active={toggle === "data"}
+            onClick={() => setToggle("data")}
           >
-            CI/CD
+            DATA
           </ToggleButton>
           <Divider />
           <ToggleButton
-            active={toggle === "infra"}
-            onClick={() => setToggle("infra")}
+            active={toggle === "dashboard"}
+            onClick={() => setToggle("dashboard")}
           >
-            INFRA
+            DASHBOARD
           </ToggleButton>
           <Divider />
           <ToggleButton
-            active={toggle === "fullstack"}
-            onClick={() => setToggle("fullstack")}
+            active={toggle === "sql"}
+            onClick={() => setToggle("sql")}
           >
-            FULLSTACK
+            SQL
           </ToggleButton>
         </ToggleButtonGroup>
         <CardContainer>
