@@ -114,7 +114,7 @@ export const projects = [
     tags: ["Python", "Pandas", "EDA", "Data Cleaning"],
     category: "DATA",
     github: "https://github.com/a5hhaad",
-    webapp: "https://github.com/a5hhaad",
+    webapp: "/projects/retail-sales-eda/",
   },
   {
     id: 1,
@@ -126,7 +126,7 @@ export const projects = [
     tags: ["Excel", "Pivot Tables", "Dashboard", "HR Analytics"],
     category: "DASHBOARD",
     github: "https://github.com/a5hhaad",
-    webapp: "https://github.com/a5hhaad",
+    webapp: "/projects/hr-attrition-dashboard/",
   },
   {
     id: 2,
@@ -138,7 +138,7 @@ export const projects = [
     tags: ["MySQL", "SQL", "JOINs", "CTEs", "Subqueries"],
     category: "SQL",
     github: "https://github.com/a5hhaad",
-    webapp: "https://github.com/a5hhaad",
+    webapp: "/projects/ecommerce-sql-exploration/",
   },
   {
     id: 3,
@@ -150,6 +150,6 @@ export const projects = [
     tags: ["Excel", "Power BI", "Sales Analysis", "Dashboard"],
     category: "DASHBOARD",
     github: "https://github.com/a5hhaad",
-    webapp: "https://github.com/a5hhaad",
+    webapp: "/projects/sales-data-dashboard/",
   },
 ];
